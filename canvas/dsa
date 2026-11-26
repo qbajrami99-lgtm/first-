@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<thml lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>where am i?</title>
+</head>
+<body>
+<h1>where am i?</h1>
+<p>this page uses your location only to show it to you. nothing is vaced.</p>
+
+<button id="findMe">find my location</button>
+<p id="out">Click the button to see your location.</p>
+    
+<script>
+        const button = document.getElementById("findme");
+        const out = document.get.ElementById("out");
+
+        //ask only after a click, never on page load
+        button.addEventListener("click",()=>{
+    if("geolocation" in navigator){
+        navigator.geolocation.getCurrentPosition(
+    (pos) => {
+        //success: the user clicked allow That we have everything we need to goe our files and folders to our repository. Let's run the first command. Let's complete this command and what these command does is it creates a key folder in your directory. Let's see if folder is created or not as you can see here, there is no such folder created as you can see here, there is most such
+        out.textContent= 
+        pos.coords.latitude + "," + pos.coords.longitude;
+    },
+  () =>{
+    // error: blocked, or the location cloud not be found
+    out.textContent ="No location.";
+  },
+);
+}
+});
+<script>pershendetje kjo osht ni faqe ku perfaqson lokacionin tem 
+</body>
+<html>
